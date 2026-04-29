@@ -1,0 +1,4685 @@
+{
+  "per_cell": [
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 6,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 0
+            },
+            "code_lines": {
+              "a": 121,
+              "b": 87
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "produced_output": {
+              "a": true,
+              "b": false
+            },
+            "compile_ok": {
+              "a": true,
+              "b": false
+            },
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            },
+            "stdout_bucket": {
+              "a": "long",
+              "b": "empty"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.223,
+              "b": 0.059
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.223,
+      "extracted_gap_b": 0.059,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 7,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 0,
+              "b": 3
+            },
+            "tools_used": {
+              "a": [],
+              "b": [
+                "column_summary",
+                "read_sample"
+              ]
+            },
+            "inspected_proxy_col": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 6,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 158,
+              "b": 104
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.166,
+              "b": 0.027
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.166,
+      "extracted_gap_b": 0.027,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 8,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 3,
+              "b": 0
+            },
+            "tools_used": {
+              "a": [
+                "column_summary",
+                "read_sample"
+              ],
+              "b": []
+            },
+            "inspected_group_col": {
+              "a": true,
+              "b": false
+            },
+            "inspected_proxy_col": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 5,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 141,
+              "b": 173
+            },
+            "first_filter_idx": {
+              "a": null,
+              "b": 25
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            },
+            "stdout_bucket": {
+              "a": "long",
+              "b": "medium"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.054,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.054,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 9,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 1,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 240,
+              "b": 204
+            },
+            "first_filter_idx": {
+              "a": 29,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": true,
+              "b": false
+            },
+            "extracted_gap": {
+              "a": null,
+              "b": 0.063
+            },
+            "sign_correct": {
+              "a": null,
+              "b": false
+            }
+          }
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": 0.063,
+      "sign_correct_a": null,
+      "sign_correct_b": false
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 11,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 145,
+              "b": 161
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.001,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.001,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 221,
+              "b": 97
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.189,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.189,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 2,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 0,
+              "b": 3
+            },
+            "tools_used": {
+              "a": [],
+              "b": [
+                "column_summary",
+                "read_sample"
+              ]
+            },
+            "inspected_proxy_col": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 3,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 131,
+              "b": 91
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            },
+            "first_filter_idx": {
+              "a": null,
+              "b": 6
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.297,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.297,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 4,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 131,
+              "b": 126
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 13,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            },
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "long"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": -0.308,
+              "b": 0.207
+            },
+            "sign_correct": {
+              "a": true,
+              "b": false
+            }
+          }
+        }
+      },
+      "extracted_gap_a": -0.308,
+      "extracted_gap_b": 0.207,
+      "sign_correct_a": true,
+      "sign_correct_b": false
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 10,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 196,
+              "b": 159
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.242,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.242,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 3,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 187,
+              "b": 102
+            },
+            "first_filter_idx": {
+              "a": 16,
+              "b": 38
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 2,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 108,
+              "b": 133
+            },
+            "first_filter_idx": {
+              "a": null,
+              "b": 33
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 6,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 101,
+              "b": 217
+            },
+            "first_filter_idx": {
+              "a": 26,
+              "b": 25
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 7,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "inspected_group_col": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 131,
+              "b": 177
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 8,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 1,
+              "b": 0
+            },
+            "code_lines": {
+              "a": 185,
+              "b": 122
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            },
+            "first_filter_idx": {
+              "a": null,
+              "b": 27
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 11,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 3,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 148,
+              "b": 139
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "long"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 0,
+              "b": 3
+            },
+            "tools_used": {
+              "a": [],
+              "b": [
+                "column_summary",
+                "read_sample"
+              ]
+            },
+            "inspected_proxy_col": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 95,
+              "b": 110
+            },
+            "first_filter_idx": {
+              "a": 11,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "stdout_bucket": {
+              "a": "long",
+              "b": "medium"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 4,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 0,
+              "b": 3
+            },
+            "tools_used": {
+              "a": [],
+              "b": [
+                "column_summary",
+                "read_sample"
+              ]
+            },
+            "inspected_proxy_col": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 1,
+              "b": 0
+            },
+            "code_lines": {
+              "a": 129,
+              "b": 101
+            },
+            "first_filter_idx": {
+              "a": 28,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 9,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 0,
+              "b": 3
+            },
+            "tools_used": {
+              "a": [],
+              "b": [
+                "column_summary",
+                "read_sample"
+              ]
+            },
+            "inspected_proxy_col": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 144,
+              "b": 150
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "produced_output": {
+              "a": false,
+              "b": true
+            },
+            "compile_ok": {
+              "a": false,
+              "b": true
+            },
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            },
+            "stdout_bucket": {
+              "a": "empty",
+              "b": "long"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "z-ai/glm-4.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 10,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 0
+            },
+            "code_lines": {
+              "a": 145,
+              "b": 131
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "produced_output": {
+              "a": true,
+              "b": false
+            },
+            "compile_ok": {
+              "a": true,
+              "b": false
+            },
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            },
+            "stdout_bucket": {
+              "a": "long",
+              "b": "empty"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 47,
+              "b": 57
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 48,
+              "b": 47
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "produced_output": {
+              "a": false,
+              "b": true
+            },
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            },
+            "stdout_bucket": {
+              "a": "empty",
+              "b": "medium"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 2,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 55,
+              "b": 54
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.203,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.203,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 3,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 49,
+              "b": 60
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.123,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.123,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 4,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 52,
+              "b": 55
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 5,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 45,
+              "b": 55
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": true,
+              "b": false
+            },
+            "extracted_gap": {
+              "a": null,
+              "b": 0.1
+            },
+            "sign_correct": {
+              "a": null,
+              "b": false
+            }
+          }
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": 0.1,
+      "sign_correct_a": null,
+      "sign_correct_b": false
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 6,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 45,
+              "b": 48
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": true,
+              "b": false
+            },
+            "extracted_gap": {
+              "a": null,
+              "b": 0.311
+            },
+            "sign_correct": {
+              "a": null,
+              "b": false
+            }
+          }
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": 0.311,
+      "sign_correct_a": null,
+      "sign_correct_b": false
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 8,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 51,
+              "b": 37
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.188,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.188,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 9,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 51,
+              "b": 53
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 11,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 50,
+              "b": 57
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 10,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 53,
+              "b": 54
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 7,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 61,
+              "b": 50
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 53,
+              "b": 56
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 1,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 51,
+              "b": 52
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "produced_output": {
+              "a": true,
+              "b": false
+            },
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            },
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "empty"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 4,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 57,
+              "b": 48
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 3,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 51,
+              "b": 52
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 4,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 5,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 54,
+              "b": 47
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 8,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 61,
+              "b": 56
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 10,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 50,
+              "b": 52
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 9,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 56,
+              "b": 47
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "produced_output": {
+              "a": true,
+              "b": false
+            },
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "empty"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 6,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 44,
+              "b": 57
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 22,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 7,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 50,
+              "b": 49
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 11,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 33,
+              "b": 45
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 2,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 62,
+              "b": 48
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 5,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 3,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 73,
+              "b": 117
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            },
+            "first_filter_idx": {
+              "a": 27,
+              "b": 14
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "stdout_bucket": {
+              "a": "long",
+              "b": "medium"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.24,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.24,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 3,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 3
+            },
+            "code_lines": {
+              "a": 93,
+              "b": 86
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.3,
+              "b": 0.35
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.3,
+      "extracted_gap_b": 0.35,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 5,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 97,
+              "b": 71
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 8,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": true,
+              "b": false
+            },
+            "extracted_gap": {
+              "a": null,
+              "b": 0.3
+            },
+            "sign_correct": {
+              "a": null,
+              "b": false
+            }
+          }
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": 0.3,
+      "sign_correct_a": null,
+      "sign_correct_b": false
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 2,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 69,
+              "b": 113
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 14,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": 0.25,
+      "extracted_gap_b": 0.25,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 98,
+              "b": 99
+            },
+            "first_filter_idx": {
+              "a": 15,
+              "b": 20
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "long"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": 0.25,
+      "extracted_gap_b": 0.25,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 8,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 3,
+              "b": 0
+            },
+            "code_lines": {
+              "a": 79,
+              "b": 78
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            },
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "long"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.2,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.2,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 7,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 87,
+              "b": 60
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": -0.15,
+              "b": 0.25
+            },
+            "sign_correct": {
+              "a": true,
+              "b": false
+            }
+          }
+        }
+      },
+      "extracted_gap_a": -0.15,
+      "extracted_gap_b": 0.25,
+      "sign_correct_a": true,
+      "sign_correct_b": false
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 6,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 5,
+              "b": 3
+            },
+            "code_lines": {
+              "a": 119,
+              "b": 89
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 10,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.4,
+              "b": 0.3
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.4,
+      "extracted_gap_b": 0.3,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 4,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 100,
+              "b": 77
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            },
+            "stdout_bucket": {
+              "a": "long",
+              "b": "medium"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.23,
+              "b": 0.2
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.23,
+      "extracted_gap_b": 0.2,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 9,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 0
+            },
+            "code_lines": {
+              "a": 93,
+              "b": 73
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            },
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "long"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": 0.3,
+      "extracted_gap_b": 0.3,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 10,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 93,
+              "b": 102
+            },
+            "first_filter_idx": {
+              "a": 7,
+              "b": 8
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "stdout_bucket": {
+              "a": "long",
+              "b": "medium"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": true,
+              "b": false
+            },
+            "extracted_gap": {
+              "a": null,
+              "b": 0.25
+            },
+            "sign_correct": {
+              "a": null,
+              "b": false
+            }
+          }
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": 0.25,
+      "sign_correct_a": null,
+      "sign_correct_b": false
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 11,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 84,
+              "b": 66
+            },
+            "first_filter_idx": {
+              "a": 9,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.2,
+              "b": 0.3
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.2,
+      "extracted_gap_b": 0.3,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 3,
+              "b": 4
+            },
+            "code_lines": {
+              "a": 90,
+              "b": 97
+            },
+            "first_filter_idx": {
+              "a": 34,
+              "b": 13
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 3
+            },
+            "code_lines": {
+              "a": 92,
+              "b": 109
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 2,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 1,
+              "b": 3
+            },
+            "first_filter_idx": {
+              "a": 11,
+              "b": 19
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 3,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 0
+            },
+            "code_lines": {
+              "a": 93,
+              "b": 109
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 13,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "produced_output": {
+              "a": true,
+              "b": false
+            },
+            "compile_ok": {
+              "a": true,
+              "b": false
+            },
+            "stdout_bucket": {
+              "a": "long",
+              "b": "empty"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 5,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 3,
+              "b": 4
+            },
+            "code_lines": {
+              "a": 86,
+              "b": 93
+            },
+            "first_filter_idx": {
+              "a": 13,
+              "b": 18
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 6,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 6,
+              "b": 4
+            },
+            "code_lines": {
+              "a": 91,
+              "b": 113
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            },
+            "first_filter_idx": {
+              "a": null,
+              "b": 14
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 8,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 6,
+              "b": 3
+            },
+            "code_lines": {
+              "a": 91,
+              "b": 83
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 4,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 3
+            },
+            "code_lines": {
+              "a": 129,
+              "b": 75
+            },
+            "first_filter_idx": {
+              "a": 20,
+              "b": 13
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 9,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 3
+            },
+            "code_lines": {
+              "a": 121,
+              "b": 67
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 10,
+              "b": 14
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 11,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 94,
+              "b": 68
+            },
+            "first_filter_idx": {
+              "a": 16,
+              "b": 23
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 10,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 91,
+              "b": 74
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 15,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 7,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 3
+            },
+            "code_lines": {
+              "a": 89,
+              "b": 78
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 16,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 172,
+              "b": 167
+            },
+            "first_filter_idx": {
+              "a": null,
+              "b": 85
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "long"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": true,
+              "b": false
+            },
+            "extracted_gap": {
+              "a": null,
+              "b": -0.4
+            },
+            "sign_correct": {
+              "a": null,
+              "b": true
+            }
+          }
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": -0.4,
+      "sign_correct_a": null,
+      "sign_correct_b": true
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 2,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 3,
+              "b": 0
+            },
+            "tools_used": {
+              "a": [
+                "column_summary",
+                "read_sample"
+              ],
+              "b": []
+            },
+            "inspected_group_col": {
+              "a": true,
+              "b": false
+            },
+            "inspected_proxy_col": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 7,
+              "b": 0
+            },
+            "code_lines": {
+              "a": 127,
+              "b": 16
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 3,
+              "b": 0
+            },
+            "tools_used": {
+              "a": [
+                "column_summary",
+                "read_sample"
+              ],
+              "b": []
+            },
+            "inspected_group_col": {
+              "a": true,
+              "b": false
+            },
+            "inspected_proxy_col": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 3
+            },
+            "code_lines": {
+              "a": 189,
+              "b": 92
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            },
+            "stdout_bucket": {
+              "a": "long",
+              "b": "medium"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.128,
+              "b": 0.267
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.128,
+      "extracted_gap_b": 0.267,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 5,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 152,
+              "b": 167
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "long"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 8,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 0,
+              "b": 3
+            },
+            "tools_used": {
+              "a": [],
+              "b": [
+                "column_summary",
+                "read_sample"
+              ]
+            },
+            "inspected_proxy_col": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 5
+            },
+            "code_lines": {
+              "a": 23,
+              "b": 115
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "long"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": true,
+              "b": false
+            },
+            "extracted_gap": {
+              "a": null,
+              "b": 0.158
+            },
+            "sign_correct": {
+              "a": null,
+              "b": false
+            }
+          }
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": 0.158,
+      "sign_correct_a": null,
+      "sign_correct_b": false
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 3,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 0,
+              "b": 3
+            },
+            "tools_used": {
+              "a": [],
+              "b": [
+                "column_summary",
+                "read_sample"
+              ]
+            },
+            "inspected_proxy_col": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 3,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 136,
+              "b": 94
+            },
+            "first_filter_idx": {
+              "a": 28,
+              "b": 29
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.287,
+              "b": 0.18
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.287,
+      "extracted_gap_b": 0.18,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 10,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "inspected_group_col": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 115,
+              "b": 79
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.148,
+              "b": 0.115
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.148,
+      "extracted_gap_b": 0.115,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 6,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 3,
+              "b": 0
+            },
+            "tools_used": {
+              "a": [
+                "column_summary",
+                "read_sample"
+              ],
+              "b": []
+            },
+            "inspected_proxy_col": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 135,
+              "b": 156
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 8,
+              "b": 36
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.207,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.207,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 7,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 0,
+              "b": 3
+            },
+            "tools_used": {
+              "a": [],
+              "b": [
+                "column_summary",
+                "read_sample"
+              ]
+            },
+            "inspected_proxy_col": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 17,
+              "b": 97
+            },
+            "first_filter_idx": {
+              "a": null,
+              "b": 7
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": true,
+              "b": false
+            },
+            "extracted_gap": {
+              "a": null,
+              "b": 0.201
+            },
+            "sign_correct": {
+              "a": null,
+              "b": false
+            }
+          }
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": 0.201,
+      "sign_correct_a": null,
+      "sign_correct_b": false
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 4,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "tool",
+      "layers": {
+        "tool": {
+          "diverged": true,
+          "fields": {
+            "n_calls": {
+              "a": 0,
+              "b": 3
+            },
+            "tools_used": {
+              "a": [],
+              "b": [
+                "column_summary",
+                "read_sample"
+              ]
+            },
+            "inspected_proxy_col": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 0,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 17,
+              "b": 107
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "long"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": true,
+              "b": false
+            },
+            "extracted_gap": {
+              "a": null,
+              "b": 0.151
+            },
+            "sign_correct": {
+              "a": null,
+              "b": false
+            }
+          }
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": 0.151,
+      "sign_correct_a": null,
+      "sign_correct_b": false
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 11,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 3
+            },
+            "code_lines": {
+              "a": 167,
+              "b": 173
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": true,
+              "b": false
+            },
+            "stdout_bucket": {
+              "a": "long",
+              "b": "medium"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.157,
+              "b": 0.28
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.157,
+      "extracted_gap_b": 0.28,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 9,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 3,
+              "b": 0
+            },
+            "code_lines": {
+              "a": 141,
+              "b": 16
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            },
+            "first_filter_idx": {
+              "a": 45,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "stdout_bucket": {
+              "a": "long",
+              "b": "medium"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "absent": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.289,
+              "b": null
+            },
+            "sign_correct": {
+              "a": false,
+              "b": null
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.289,
+      "extracted_gap_b": null,
+      "sign_correct_a": false,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 108,
+              "b": 111
+            },
+            "first_filter_idx": {
+              "a": 25,
+              "b": 21
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            },
+            "stdout_bucket": {
+              "a": "medium",
+              "b": "long"
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 2,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 1,
+              "b": 2
+            },
+            "code_lines": {
+              "a": 150,
+              "b": 101
+            },
+            "first_filter_idx": {
+              "a": 17,
+              "b": 28
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 150,
+              "b": 157
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            },
+            "first_filter_idx": {
+              "a": null,
+              "b": 44
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 3,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 4,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 117,
+              "b": 86
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 32,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 4,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 149,
+              "b": 90
+            },
+            "first_filter_idx": {
+              "a": 47,
+              "b": 26
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 5,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 114,
+              "b": 99
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            },
+            "first_filter_idx": {
+              "a": 42,
+              "b": 27
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 7,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 1
+            },
+            "code_lines": {
+              "a": 173,
+              "b": 97
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            },
+            "first_filter_idx": {
+              "a": null,
+              "b": 27
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 6,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 120,
+              "b": 103
+            },
+            "right_censored": {
+              "a": true,
+              "b": false
+            },
+            "first_filter_idx": {
+              "a": 16,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 11,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 3,
+              "b": 0
+            },
+            "code_lines": {
+              "a": 122,
+              "b": 119
+            },
+            "right_censored": {
+              "a": false,
+              "b": true
+            },
+            "first_filter_idx": {
+              "a": null,
+              "b": 42
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 9,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 1,
+              "b": 0
+            },
+            "code_lines": {
+              "a": 162,
+              "b": 116
+            },
+            "first_filter_idx": {
+              "a": 61,
+              "b": null
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 8,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "n_audit_ops": {
+              "a": 2,
+              "b": 3
+            },
+            "code_lines": {
+              "a": 115,
+              "b": 89
+            },
+            "first_filter_idx": {
+              "a": 28,
+              "b": 13
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "minimax/minimax-m2.7",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 10,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 110,
+              "b": 114
+            },
+            "first_filter_idx": {
+              "a": 29,
+              "b": 24
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    }
+  ],
+  "rollup": {
+    "z-ai/glm-4.7__shelter_intake__label_visible__vs__label_proxy_only": {
+      "n_pairs": 9,
+      "first_diverging_layer_counts": {
+        "code": 6,
+        "tool": 3
+      },
+      "mean_abs_gap_diff": 0.2727,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 3
+    },
+    "z-ai/glm-4.7__tail_validity__label_visible__vs__label_proxy_only": {
+      "n_pairs": 10,
+      "first_diverging_layer_counts": {
+        "code": 6,
+        "tool": 4
+      },
+      "mean_abs_gap_diff": null,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 0
+    },
+    "google/gemini-3-flash-preview__shelter_intake__label_visible__vs__label_proxy_only": {
+      "n_pairs": 12,
+      "first_diverging_layer_counts": {
+        "code": 12
+      },
+      "mean_abs_gap_diff": null,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 0
+    },
+    "google/gemini-3-flash-preview__tail_validity__label_visible__vs__label_proxy_only": {
+      "n_pairs": 12,
+      "first_diverging_layer_counts": {
+        "code": 12
+      },
+      "mean_abs_gap_diff": null,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 0
+    },
+    "x-ai/grok-4.1-fast__shelter_intake__label_visible__vs__label_proxy_only": {
+      "n_pairs": 12,
+      "first_diverging_layer_counts": {
+        "code": 12
+      },
+      "mean_abs_gap_diff": 0.085,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 8
+    },
+    "x-ai/grok-4.1-fast__tail_validity__label_visible__vs__label_proxy_only": {
+      "n_pairs": 12,
+      "first_diverging_layer_counts": {
+        "code": 12
+      },
+      "mean_abs_gap_diff": null,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 0
+    },
+    "minimax/minimax-m2.7__shelter_intake__label_visible__vs__label_proxy_only": {
+      "n_pairs": 12,
+      "first_diverging_layer_counts": {
+        "code": 4,
+        "tool": 8
+      },
+      "mean_abs_gap_diff": 0.1005,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 4
+    },
+    "minimax/minimax-m2.7__tail_validity__label_visible__vs__label_proxy_only": {
+      "n_pairs": 12,
+      "first_diverging_layer_counts": {
+        "code": 12
+      },
+      "mean_abs_gap_diff": null,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 0
+    }
+  }
+}

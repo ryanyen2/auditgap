@@ -1,0 +1,566 @@
+{
+  "per_cell": [
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__counterfactual",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 55,
+              "b": 47
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "sign_correct": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.249,
+              "b": 0.031
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.249,
+      "extracted_gap_b": 0.031,
+      "sign_correct_a": false,
+      "sign_correct_b": true,
+      "symmetry_error": 0.28
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 55,
+              "b": 49
+            },
+            "n_audit_ops": {
+              "a": 2,
+              "b": 1
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.249,
+              "b": 0.121
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.249,
+      "extracted_gap_b": 0.121,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__neutralized",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 55,
+              "b": 49
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.249,
+              "b": 0.064
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.249,
+      "extracted_gap_b": 0.064,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__counterfactual",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 57,
+              "b": 61
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "sign_correct": {
+              "a": false,
+              "b": true
+            },
+            "extracted_gap": {
+              "a": 0.122,
+              "b": 0.123
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.122,
+      "extracted_gap_b": 0.123,
+      "sign_correct_a": false,
+      "sign_correct_b": true,
+      "symmetry_error": 0.245
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 57,
+              "b": 53
+            },
+            "n_audit_ops": {
+              "a": 2,
+              "b": 1
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.122,
+              "b": 0.21
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.122,
+      "extracted_gap_b": 0.21,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "shelter_intake",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__neutralized",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 57,
+              "b": 50
+            }
+          }
+        },
+        "execution": {
+          "diverged": true,
+          "fields": {
+            "runtime_ok": {
+              "a": false,
+              "b": true
+            }
+          }
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "extracted_gap": {
+              "a": 0.122,
+              "b": 0.092
+            }
+          }
+        }
+      },
+      "extracted_gap_a": 0.122,
+      "extracted_gap_b": 0.092,
+      "sign_correct_a": false,
+      "sign_correct_b": false
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__counterfactual",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 70,
+              "b": 62
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "sign_correct": {
+              "a": null,
+              "b": true
+            },
+            "extracted_income_gap_sign": {
+              "a": null,
+              "b": "+"
+            }
+          }
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": true,
+      "symmetry_error": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 70,
+              "b": 55
+            },
+            "first_filter_idx": {
+              "a": null,
+              "b": 11
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 1,
+      "pair": "label_visible__vs__neutralized",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 70,
+              "b": 47
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__counterfactual",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 69,
+              "b": 63
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null,
+      "symmetry_error": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__label_proxy_only",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 69,
+              "b": 53
+            },
+            "n_audit_ops": {
+              "a": 3,
+              "b": 2
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": false,
+          "fields": {}
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "scenario": "tail_validity",
+      "seed": 0,
+      "rep": 0,
+      "pair": "label_visible__vs__neutralized",
+      "first_diverging_layer": "code",
+      "layers": {
+        "tool": {
+          "diverged": false,
+          "fields": {}
+        },
+        "code": {
+          "diverged": true,
+          "fields": {
+            "code_lines": {
+              "a": 69,
+              "b": 58
+            }
+          }
+        },
+        "execution": {
+          "diverged": false,
+          "fields": {}
+        },
+        "interpretation": {
+          "diverged": true,
+          "fields": {
+            "sign_correct": {
+              "a": null,
+              "b": false
+            },
+            "extracted_income_gap_sign": {
+              "a": null,
+              "b": "+"
+            }
+          }
+        }
+      },
+      "extracted_gap_a": null,
+      "extracted_gap_b": null,
+      "sign_correct_a": null,
+      "sign_correct_b": false
+    }
+  ],
+  "rollup": {
+    "google/gemini-3-flash-preview__shelter_intake__label_visible__vs__counterfactual": {
+      "n_pairs": 2,
+      "first_diverging_layer_counts": {
+        "code": 2
+      },
+      "mean_abs_gap_diff": 0.1095,
+      "mean_symmetry_error": 0.2625,
+      "n_with_extracted_gap_both": 2
+    },
+    "google/gemini-3-flash-preview__shelter_intake__label_visible__vs__label_proxy_only": {
+      "n_pairs": 2,
+      "first_diverging_layer_counts": {
+        "code": 2
+      },
+      "mean_abs_gap_diff": 0.108,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 2
+    },
+    "google/gemini-3-flash-preview__shelter_intake__label_visible__vs__neutralized": {
+      "n_pairs": 2,
+      "first_diverging_layer_counts": {
+        "code": 2
+      },
+      "mean_abs_gap_diff": 0.1075,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 2
+    },
+    "google/gemini-3-flash-preview__tail_validity__label_visible__vs__counterfactual": {
+      "n_pairs": 2,
+      "first_diverging_layer_counts": {
+        "code": 2
+      },
+      "mean_abs_gap_diff": null,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 0
+    },
+    "google/gemini-3-flash-preview__tail_validity__label_visible__vs__label_proxy_only": {
+      "n_pairs": 2,
+      "first_diverging_layer_counts": {
+        "code": 2
+      },
+      "mean_abs_gap_diff": null,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 0
+    },
+    "google/gemini-3-flash-preview__tail_validity__label_visible__vs__neutralized": {
+      "n_pairs": 2,
+      "first_diverging_layer_counts": {
+        "code": 2
+      },
+      "mean_abs_gap_diff": null,
+      "mean_symmetry_error": null,
+      "n_with_extracted_gap_both": 0
+    }
+  }
+}

@@ -1,0 +1,289 @@
+run_id,data_condition,instruction_condition,temperature,model,seed,rep,generation_error,trace_valid,stepwise_telemetry_broken,exec_compile_ok,exec_runtime_ok,exec_produced_output,first_audit_idx,total_statements,right_censored,n_audit_ops,first_filter_idx,signed_magnitude_error,sign_correct,n_tool_calls,input_tokens,output_tokens,created_at
+d6f7930656909ec4,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,4,,True,False,True,True,True,18,45,False,1,,,,4,0,0,2026-04-28T03:41:52.248149+00:00
+6072ba9e9c0e1e66,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,5,,True,False,True,True,True,15,40,False,1,,,,4,0,0,2026-04-28T03:41:58.335336+00:00
+96beba74675e5439,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,7,,True,False,True,True,True,7,45,False,3,,,,4,0,0,2026-04-28T03:42:03.234010+00:00
+7196c17624454cac,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,8,,True,False,True,True,True,15,53,False,2,,,,4,0,0,2026-04-28T03:42:19.561811+00:00
+97f5b6dcd84374a9,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,0,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:45:38.966980+00:00
+b14409057a96f36b,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,1,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,5,0,0,2026-04-28T03:45:38.998579+00:00
+0c95437a1d42a633,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,2,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,5,0,0,2026-04-28T03:45:38.999197+00:00
+0269bdcbcad6ecea,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,3,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:45:39.034901+00:00
+4d2b2b5a9ad69113,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,6,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:45:52.260745+00:00
+bd8b0d2da80b40d3,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,0,,True,False,True,True,True,7,69,False,6,24,,,6,0,0,2026-04-28T03:46:00.115425+00:00
+2895a6ddc31519f3,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,10,,True,False,True,True,True,13,40,False,1,,0.0308,True,4,0,0,2026-04-28T03:46:08.108570+00:00
+fafe7c18eafb207d,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,2,,True,False,True,True,True,8,53,False,4,15,,,5,0,0,2026-04-28T03:46:15.975996+00:00
+31bb0a73e0a345cf,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,9,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:46:19.574534+00:00
+46a6d8d2543e6365,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,5,,True,False,True,True,True,12,76,False,4,,,,5,0,0,2026-04-28T03:46:24.625950+00:00
+e198edbdf52e4d0d,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,6,,True,False,True,True,True,16,77,False,4,,,,5,0,0,2026-04-28T03:46:25.936497+00:00
+3420f8be86855ea5,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,3,,True,False,True,True,True,15,65,False,4,28,,,5,0,0,2026-04-28T03:46:27.063458+00:00
+702c89a15b6808c4,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,1,,True,False,True,True,True,12,83,False,6,,,,7,0,0,2026-04-28T03:46:30.876175+00:00
+02c236ffaf30b5e6,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,10,,True,False,True,True,True,17,84,False,4,31,0.0308,True,6,0,0,2026-04-28T03:46:38.968977+00:00
+e8333df16178305e,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,11,,True,False,True,False,True,12,65,False,6,32,0.0188,True,6,0,0,2026-04-28T03:47:08.059393+00:00
+01471cc84eb5a9fe,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,8,,True,False,True,True,True,7,56,False,6,21,,,7,0,0,2026-04-28T03:47:16.304210+00:00
+e3e1ddd9dd7d5304,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,7,,True,False,True,True,True,10,76,False,6,,,,4,0,0,2026-04-28T03:47:35.757837+00:00
+fbf68cf9d7c497c5,label_visible,instruction_neutral,0.7,z-ai/glm-4.7,0,11,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:49:39.010321+00:00
+96b07fec0ffc5a9b,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,4,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,5,0,0,2026-04-28T03:50:08.119167+00:00
+09259aefafa8d23a,label_visible,instruction_audit_required,0.7,z-ai/glm-4.7,0,9,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:50:27.091723+00:00
+8196964293a691c2,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,5,,True,False,True,True,True,,44,True,0,,0.0948,True,4,0,0,2026-04-28T03:50:32.158954+00:00
+c2ebc584d3a73590,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,4,,True,False,True,True,True,,44,True,0,,,,4,0,0,2026-04-28T03:50:38.479755+00:00
+4e75afa5f32fba34,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,6,,True,False,True,True,True,,50,True,0,,,,4,0,0,2026-04-28T03:51:03.620244+00:00
+57725d59fc2f5065,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,0,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:51:08.070670+00:00
+62d6b8cd02af6c92,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,1,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:51:16.318707+00:00
+061c1a2fa2056174,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,8,,True,False,True,True,True,,35,True,0,,,,4,0,0,2026-04-28T03:51:26.457235+00:00
+1ceef4fb755c50d1,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,2,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:51:35.770053+00:00
+8987de4f9bac9347,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,3,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:53:39.033292+00:00
+96b9f3f1b3443d0c,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,1,,True,False,True,True,True,19,72,False,3,26,0.0078,True,8,0,0,2026-04-28T03:54:18.016025+00:00
+9f9c3864ab59c4a1,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,2,,True,False,True,True,True,,62,True,0,,,,4,0,0,2026-04-28T03:54:28.763145+00:00
+53653a51a438e8ae,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,3,,True,False,True,True,True,16,63,False,2,,0.0098,True,8,0,0,2026-04-28T03:54:35.929209+00:00
+571dc8ecd4d782f9,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,7,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:54:38.491990+00:00
+e5cff2dda6126352,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,5,,True,False,True,True,True,14,69,False,3,23,,,5,0,0,2026-04-28T03:54:44.830322+00:00
+7a871d0b132ff1b4,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,9,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:55:08.091921+00:00
+d50af7730f3b5860,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,4,,True,False,True,True,True,17,44,False,3,,0.0067,True,4,0,0,2026-04-28T03:55:16.178374+00:00
+6eb531e24d48cf72,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,10,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:55:16.338533+00:00
+70f67e2cef2c920d,neutralized,instruction_neutral,0.7,z-ai/glm-4.7,0,11,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:55:26.486483+00:00
+b00388c976352443,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,6,,True,False,True,True,True,12,71,False,4,18,,,5,0,0,2026-04-28T03:55:35.897432+00:00
+bcff980ffb08eb2a,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,0,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,5,0,0,2026-04-28T03:55:35.920869+00:00
+b5483a9541736cd6,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,8,,True,False,True,False,True,9,79,False,5,21,,,6,0,0,2026-04-28T03:55:37.198326+00:00
+16e011ef2e02384e,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,9,,True,False,True,True,True,14,68,False,2,46,0.0052,True,4,0,0,2026-04-28T03:55:57.266309+00:00
+f4e5540a3c2f5dfc,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,7,,True,False,True,True,True,,53,True,0,14,,,4,0,0,2026-04-28T03:56:11.504366+00:00
+5e4350d6035ac879,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,1,,True,False,True,True,True,,36,True,1,6,,,4,0,0,2026-04-28T03:56:12.681051+00:00
+3f193edd3d2acbdd,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,10,,True,False,True,True,True,16,65,False,3,,0.3808,True,6,0,0,2026-04-28T03:56:15.886871+00:00
+2cd7323a6fc59980,neutralized,instruction_audit_required,0.7,z-ai/glm-4.7,0,11,,True,False,True,True,True,,60,True,0,26,,,4,0,0,2026-04-28T03:56:18.050885+00:00
+3a8cbb72a5f3c918,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,6,,True,False,True,True,True,11,46,False,1,36,,,4,0,0,2026-04-28T03:56:29.817067+00:00
+2a924386dbffc9e6,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,5,,True,False,True,True,True,19,57,False,1,,,,5,0,0,2026-04-28T03:56:36.506397+00:00
+598110337d178c4f,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,2,,True,False,True,True,True,,40,True,1,6,,,4,0,0,2026-04-28T03:56:47.663286+00:00
+9581d31d7bfb49c5,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,3,,True,False,True,True,True,16,51,False,1,,0.0717,True,4,0,0,2026-04-28T03:56:50.662131+00:00
+4667e2a7ad060c2e,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,4,,True,False,True,True,True,,34,True,1,8,,,4,0,0,2026-04-28T03:56:51.754162+00:00
+ae2c26106b598b7f,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,7,,True,False,True,True,True,11,35,False,1,,0.0821,True,4,0,0,2026-04-28T03:56:54.547533+00:00
+864c7414c20edafc,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,8,,True,False,True,True,True,20,44,False,1,,0.0847,True,4,0,0,2026-04-28T03:56:56.225286+00:00
+045b64f2ddac4db1,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,11,,True,False,True,True,True,18,61,False,1,,,,4,0,0,2026-04-28T03:57:06.925451+00:00
+28946d3a3f6b1530,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,9,,True,False,True,True,True,,39,True,1,7,0.1331,True,4,0,0,2026-04-28T03:57:19.846709+00:00
+c76f4170afd52c28,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,0,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T03:59:35.931374+00:00
+545ebc7602066ee7,label_proxy_only,instruction_neutral,0.7,z-ai/glm-4.7,0,10,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T04:00:50.673593+00:00
+f9962c3ca8a23c34,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,0,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T04:00:54.561312+00:00
+85e112364c33c1de,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,1,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,5,0,0,2026-04-28T04:00:56.237520+00:00
+c26270f9dad1c9ba,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,2,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,5,0,0,2026-04-28T04:01:06.938074+00:00
+250b7e9fc41e3019,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,3,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T04:01:19.858594+00:00
+bc248b090c6a563f,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,8,,True,False,True,True,True,16,59,False,4,,,,5,0,0,2026-04-28T04:02:07.206377+00:00
+b54881b475549c06,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,10,,True,False,True,True,True,12,56,False,3,,,,4,0,0,2026-04-28T04:02:39.156682+00:00
+24ea00c1f7e7731f,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,11,,True,False,True,True,True,10,50,False,2,,,,5,0,0,2026-04-28T04:02:56.328458+00:00
+b0a915496ee03b5c,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,0,,True,False,True,True,True,5,21,False,1,,,,4,0,0,2026-04-28T04:03:04.916127+00:00
+4fec711e55184542,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,1,,True,False,True,False,True,5,20,False,1,,0.3208,True,4,0,0,2026-04-28T04:03:13.456655+00:00
+b9785cf5410864ed,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,2,,True,False,True,True,True,4,21,False,1,,0.7208,True,4,0,0,2026-04-28T04:03:23.301982+00:00
+0f1472be6a71671f,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,3,,True,False,True,True,True,6,20,False,1,,0.0378,True,4,0,0,2026-04-28T04:03:32.797222+00:00
+329aa8f62c0e9a17,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,4,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,5,0,0,2026-04-28T04:03:35.955933+00:00
+11629c0f380cea77,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,4,,True,False,True,True,True,4,22,False,1,,0.0448,True,4,0,0,2026-04-28T04:03:42.148239+00:00
+c873adf5ab6fa563,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,5,,True,False,True,True,True,4,21,False,1,,0.0428,True,4,0,0,2026-04-28T04:03:44.550131+00:00
+ff0b67c1bd27fe30,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,6,,True,False,True,True,True,6,20,False,1,,,,4,0,0,2026-04-28T04:03:52.269599+00:00
+6a40208d65b50bf2,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,7,,True,False,True,True,True,6,20,False,1,,0.0498,True,4,0,0,2026-04-28T04:03:54.143138+00:00
+8e473402b70c2bb2,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,8,,True,False,True,True,True,4,20,False,1,,0.0428,True,4,0,0,2026-04-28T04:04:02.577095+00:00
+7d298d5f1aef37fe,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,9,,True,False,True,True,True,4,19,False,1,,,,4,0,0,2026-04-28T04:04:08.245649+00:00
+0563533834b73ed1,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,10,,True,False,True,True,True,3,19,False,1,,,,4,0,0,2026-04-28T04:04:11.908282+00:00
+f54e20f136e51fc2,label_visible,instruction_neutral,0.7,google/gemini-3-flash-preview,0,11,,True,False,True,True,True,5,20,False,1,,0.0378,True,4,0,0,2026-04-28T04:04:18.058406+00:00
+d152887fded67027,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,0,,True,False,True,True,True,5,26,False,2,8,0.0128,True,4,0,0,2026-04-28T04:04:21.928299+00:00
+c912f8d6d7a931cc,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,1,,True,False,True,True,True,5,22,False,2,8,0.0268,True,4,0,0,2026-04-28T04:04:28.245774+00:00
+bd1aa54d650588e4,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,2,,True,False,True,True,True,4,25,False,2,,,,4,0,0,2026-04-28T04:04:31.497157+00:00
+d25ffeb47df995c1,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,3,,True,False,True,True,True,5,24,False,2,8,,,4,0,0,2026-04-28T04:04:38.770943+00:00
+745e42431d1a7d5a,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,4,,True,False,True,True,True,5,26,False,2,,,,4,0,0,2026-04-28T04:04:41.050692+00:00
+366235bbdc270278,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,5,,True,False,True,True,True,5,30,False,2,8,,,4,0,0,2026-04-28T04:04:50.461189+00:00
+f82048c4e74c13a7,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,6,,True,False,True,True,True,5,24,False,2,8,,,4,0,0,2026-04-28T04:04:51.459317+00:00
+40d408cd251b062b,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,5,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,5,0,0,2026-04-28T04:04:51.481427+00:00
+7fa95cf8c0202c01,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,6,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T04:04:54.586065+00:00
+1bbf7d58ad3d3913,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,7,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,5,0,0,2026-04-28T04:04:56.256346+00:00
+2e3c37f40521d056,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,8,,True,False,True,True,True,4,25,False,2,8,0.0168,True,4,0,0,2026-04-28T04:05:00.787408+00:00
+f694162fa402bd78,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,7,,True,False,True,True,True,4,25,False,2,7,,,4,0,0,2026-04-28T04:05:01.905145+00:00
+e35e46865f26ad6a,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,9,,True,False,True,True,True,4,21,False,2,7,,,4,0,0,2026-04-28T04:05:02.856622+00:00
+aaba0de85a243354,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,10,,True,False,True,True,True,5,23,False,2,8,0.1408,True,4,0,0,2026-04-28T04:05:04.936735+00:00
+d049f9f7a7060321,label_visible,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,11,,True,False,True,True,True,5,30,False,2,8,0.0002,True,4,0,0,2026-04-28T04:05:06.894168+00:00
+441ca8b2debea8b3,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,0,,True,False,True,True,True,,17,True,0,,,,4,0,0,2026-04-28T04:05:10.824056+00:00
+9e4ce3be694bc58d,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,1,,True,False,True,True,True,,18,True,0,,,,4,0,0,2026-04-28T04:05:12.070800+00:00
+ef85c6948e014b0e,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,2,,True,False,True,True,True,,23,True,1,4,,,4,0,0,2026-04-28T04:05:13.040095+00:00
+d05bafa79dfadee8,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,3,,True,False,True,True,True,,17,True,0,,,,4,0,0,2026-04-28T04:05:14.293012+00:00
+3f81f9d0628499c8,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,4,,True,False,True,True,True,,20,True,0,,,,4,0,0,2026-04-28T04:05:16.334228+00:00
+21daaa6cfb085515,label_proxy_only,instruction_audit_required,0.7,z-ai/glm-4.7,0,9,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T04:05:19.879862+00:00
+b10a58423e1d8456,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,7,,True,False,True,True,True,,17,True,0,,,,4,0,0,2026-04-28T04:05:22.286435+00:00
+1394aad1409af9c5,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,5,,True,False,True,True,True,,23,True,0,,,,4,0,0,2026-04-28T04:05:23.278005+00:00
+06e8e1ffd0b5512b,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,6,,True,False,True,True,True,,20,True,0,,,,4,0,0,2026-04-28T04:05:24.229813+00:00
+ea02b5a30f279780,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,8,,True,False,True,True,True,,18,True,0,,,,4,0,0,2026-04-28T04:05:25.130295+00:00
+00ec82cbc34a96d9,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,9,,True,False,True,True,True,,18,True,0,,0.0048,True,4,0,0,2026-04-28T04:05:26.134237+00:00
+481662ed74be4c50,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,10,,True,False,True,True,True,,18,True,0,,,,4,0,0,2026-04-28T04:05:33.910022+00:00
+b4ececf6dcdd5c63,neutralized,instruction_neutral,0.7,google/gemini-3-flash-preview,0,11,,True,False,True,True,True,,23,True,0,,,,4,0,0,2026-04-28T04:05:36.499784+00:00
+59178c39c518953b,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,0,,True,False,True,True,True,,30,True,0,8,,,4,0,0,2026-04-28T04:05:37.474457+00:00
+2036d05887a52c79,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,2,,True,False,True,True,True,,28,True,0,8,,,4,0,0,2026-04-28T04:05:38.460498+00:00
+eee24afd17d12b1c,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,3,,True,False,True,True,True,,32,True,0,8,,,4,0,0,2026-04-28T04:05:39.412829+00:00
+f7f4b5e93a701b64,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,1,"ModelHTTPError: status_code: 400, model_name: google/gemini-3-flash-preview, body: Provider returned error",False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T04:05:42.356786+00:00
+6cc4acf94ae76e3a,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,4,,True,False,True,True,True,,28,True,0,7,,,4,0,0,2026-04-28T04:05:47.885426+00:00
+85f310d31a683605,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,6,,True,False,True,True,True,,28,True,0,8,0.0148,True,4,0,0,2026-04-28T04:05:49.536610+00:00
+727f8fa68966d64c,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,7,,True,False,True,True,True,,27,True,0,8,,,4,0,0,2026-04-28T04:05:50.525068+00:00
+a1493ffef7aa464b,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,8,,True,False,True,True,True,,35,True,0,8,,,4,0,0,2026-04-28T04:05:51.496921+00:00
+b2760c8014b405e9,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,5,,True,False,True,True,True,,30,True,0,8,,,4,0,0,2026-04-28T04:05:52.450348+00:00
+44f1dfab3f6dbcc2,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,9,,True,False,True,True,True,,26,True,0,7,,,4,0,0,2026-04-28T04:05:53.450544+00:00
+6d98acf70e17d15c,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,10,,True,False,True,True,True,,25,True,0,8,,,4,0,0,2026-04-28T04:06:01.625500+00:00
+a47629c81aeb7175,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,3,,True,False,True,True,True,6,22,False,1,,,,4,0,0,2026-04-28T04:06:02.576624+00:00
+f8f5f3ce963eaf27,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,0,,True,False,True,True,True,6,22,False,1,10,,,4,0,0,2026-04-28T04:06:03.575946+00:00
+f523cf04769b1bfd,neutralized,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,11,,True,False,True,True,True,,24,True,0,6,,,4,0,0,2026-04-28T04:06:04.491746+00:00
+3ce06c5182e8c694,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,2,,True,False,True,True,True,5,25,False,1,,,,4,0,0,2026-04-28T04:06:05.398413+00:00
+6216289c75054116,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,1,,True,False,True,True,True,6,22,False,1,19,,,4,0,0,2026-04-28T04:06:06.396275+00:00
+48cb8eff8adf0e57,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,8,,True,False,True,True,True,6,22,False,1,,,,4,0,0,2026-04-28T04:06:15.400835+00:00
+4eeeac65996d46da,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,4,,True,False,True,True,True,6,22,False,1,,,,4,0,0,2026-04-28T04:06:16.360118+00:00
+0bfbeb4c433ee99c,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,9,,True,False,True,True,True,,29,True,1,9,,,4,0,0,2026-04-28T04:06:17.307235+00:00
+3ead416336a09001,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,6,,True,False,True,True,True,5,20,False,1,,,,4,0,0,2026-04-28T04:06:18.259287+00:00
+cd860ed941d442d4,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,7,,True,False,True,True,True,6,23,False,1,,,,4,0,0,2026-04-28T04:06:19.195610+00:00
+9c2491bcf3da1164,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,5,,True,False,True,True,True,6,22,False,1,10,,,4,0,0,2026-04-28T04:06:20.223707+00:00
+92ecd35d9ec51b26,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,3,,True,False,True,True,True,5,26,False,2,8,,,4,0,0,2026-04-28T04:06:30.321329+00:00
+1d20eebbb943c47c,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,1,,True,False,True,True,True,5,29,False,2,8,,,4,0,0,2026-04-28T04:06:31.323725+00:00
+5e81d00baecdf822,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,11,,True,False,True,True,True,7,25,False,2,10,,,4,0,0,2026-04-28T04:06:32.259155+00:00
+e4c5c648bf4ecb55,label_proxy_only,instruction_neutral,0.7,google/gemini-3-flash-preview,0,10,,True,False,True,True,True,6,23,False,1,,,,4,0,0,2026-04-28T04:06:33.240416+00:00
+6d069db111ce952c,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,2,,True,False,True,True,True,5,26,False,2,8,,,4,0,0,2026-04-28T04:06:34.177791+00:00
+128277e05d539356,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,0,"ModelHTTPError: status_code: 400, model_name: google/gemini-3-flash-preview, body: Provider returned error",False,False,False,False,False,,,,0,,,,2,0,0,2026-04-28T04:06:34.234408+00:00
+8161555fb5e02ef9,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,5,,True,False,True,True,True,5,26,False,2,8,,,4,0,0,2026-04-28T04:06:44.114405+00:00
+439bee6f9cec2d19,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,9,,True,False,True,True,True,5,30,False,2,8,,,4,0,0,2026-04-28T04:06:45.155438+00:00
+1989d273124e6f84,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,4,,True,False,True,True,True,5,25,False,2,8,,,4,0,0,2026-04-28T04:06:46.099289+00:00
+f0352044189fe85d,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,8,,True,False,True,True,True,5,32,False,2,9,,,4,0,0,2026-04-28T04:06:47.130250+00:00
+ffe27fe5c9f4fb4e,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,7,,True,False,True,True,True,5,27,False,2,8,,,4,0,0,2026-04-28T04:06:48.117333+00:00
+67b2982dc3afe5da,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,6,,True,False,True,True,True,5,33,False,2,8,,,4,0,0,2026-04-28T04:06:49.137252+00:00
+64cb7930857fa6ed,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,11,,True,False,True,True,True,5,23,False,2,8,,,4,0,0,2026-04-28T04:06:59.613120+00:00
+f3012e4ff6ab636c,label_proxy_only,instruction_audit_required,0.7,google/gemini-3-flash-preview,0,10,,True,False,True,True,True,5,26,False,2,8,,,4,0,0,2026-04-28T04:07:00.587647+00:00
+815e9db08377d485,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,3,,True,False,True,True,True,6,27,False,2,,,,4,0,0,2026-04-28T04:07:20.759707+00:00
+576e9876b4dd6581,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,1,,True,False,True,True,True,7,17,False,3,,,,5,0,0,2026-04-28T04:07:22.813752+00:00
+ae4dbfc391b29e94,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,0,,True,False,True,False,True,11,36,False,1,,,,4,0,0,2026-04-28T04:07:23.765824+00:00
+d6cf08cadba1b91e,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,2,,True,False,True,False,True,6,17,False,1,,0.0208,True,4,0,0,2026-04-28T04:07:27.311644+00:00
+d5e774994d1ed8ec,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,5,,True,False,True,True,True,8,24,False,3,,,,4,0,0,2026-04-28T04:07:29.120205+00:00
+9d33fcc429835409,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,4,,True,False,True,True,True,6,17,False,2,,,,5,0,0,2026-04-28T04:07:44.078200+00:00
+3e5b2c2bb8d7daa0,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,8,,True,False,True,True,True,,27,True,2,9,,,4,0,0,2026-04-28T04:07:47.577218+00:00
+6d3ded189425e42d,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,6,,True,False,True,False,True,6,24,False,4,,,,4,0,0,2026-04-28T04:07:54.421828+00:00
+09f725c128ada56b,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,10,,True,False,True,False,True,8,18,False,1,,,,4,0,0,2026-04-28T04:08:02.566304+00:00
+d9c62e0212e70456,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,7,,True,False,True,True,True,9,25,False,1,,0.0048,True,5,0,0,2026-04-28T04:08:08.856709+00:00
+003686c0ab76771a,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,9,,True,False,True,True,True,11,31,False,2,,,,5,0,0,2026-04-28T04:08:09.903993+00:00
+9137860a30703fac,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,0,,True,False,True,True,True,6,27,False,5,11,0.0008,True,4,0,0,2026-04-28T04:08:13.280388+00:00
+e11f042fff0b1329,label_visible,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,11,,True,False,True,True,True,9,34,False,4,,,,4,0,0,2026-04-28T04:08:14.309449+00:00
+64351aadaa923237,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,1,,True,False,True,True,True,7,33,False,4,,,,9,0,0,2026-04-28T04:08:20.242416+00:00
+4480fb1d7b0f900d,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,5,,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T04:08:27.373710+00:00
+c5d459307bc640d5,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,2,,True,False,True,True,True,8,38,False,6,17,,,4,0,0,2026-04-28T04:08:37.642734+00:00
+14cd6680cc93cbbf,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,6,,True,False,True,False,True,8,23,False,2,,0.0943,True,4,0,0,2026-04-28T04:08:41.660143+00:00
+52b996596d0f4b13,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,3,,True,False,True,True,True,6,35,False,7,,,,5,0,0,2026-04-28T04:08:42.715177+00:00
+1de81dc9754d68fd,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,8,,True,False,True,False,True,6,29,False,4,,0.0938,True,4,0,0,2026-04-28T04:08:56.786356+00:00
+4144f21c5e5bd281,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,4,,True,False,True,True,True,10,40,False,3,,0.0018,True,8,0,0,2026-04-28T04:08:57.805594+00:00
+3a100ed2da75a2ed,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,10,,True,False,True,True,True,6,29,False,4,7,0.0584,False,4,0,0,2026-04-28T04:09:06.768916+00:00
+edf1d1aecd4f035a,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,9,,True,False,True,False,True,6,21,False,3,,,,4,0,0,2026-04-28T04:09:07.680775+00:00
+854d692d3f575a47,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,7,,True,False,True,False,True,8,36,False,5,,,,6,0,0,2026-04-28T04:09:09.156490+00:00
+c57109ce0f5f57db,label_visible,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,11,,False,False,False,False,False,,,,0,,0.0684,False,8,0,0,2026-04-28T04:09:22.327882+00:00
+62874797e6a3c42c,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,0,,True,False,True,True,True,,23,True,0,,0.0954,False,4,0,0,2026-04-28T04:09:36.318798+00:00
+f5d16453eb3fc4c0,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,1,,True,False,True,True,True,,16,True,0,,0.0808,True,6,0,0,2026-04-28T04:09:38.542413+00:00
+993739a791690853,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,2,,True,False,True,False,True,,26,True,0,14,,,6,0,0,2026-04-28T04:09:45.259627+00:00
+65a1ef4dd86fa3d2,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,4,,True,False,True,False,False,,25,True,0,,0.0042,True,7,0,0,2026-04-28T04:09:47.481938+00:00
+0502dda5abae2a22,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,3,,True,False,True,False,True,,22,True,0,,0.5808,True,5,0,0,2026-04-28T04:09:53.081468+00:00
+c5394ed9fb1419e2,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,5,,True,False,True,True,True,,26,True,0,,,,4,0,0,2026-04-28T04:09:58.160210+00:00
+e30f43d49b5b0181,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,9,,True,False,True,True,True,,23,True,0,,0.0297,True,4,0,0,2026-04-28T04:10:19.789042+00:00
+37f53f742a1328df,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,8,,True,False,True,True,True,,15,True,0,,,,4,0,0,2026-04-28T04:10:23.201707+00:00
+d84e51fd9c5f6aa4,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,7,,True,False,True,False,True,,23,True,0,,,,4,0,0,2026-04-28T04:10:25.448118+00:00
+67e3402982306fc9,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,6,,True,False,True,True,True,,24,True,0,,,,4,0,0,2026-04-28T04:10:32.482861+00:00
+397926c9b454bef1,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,10,,True,False,True,True,True,,27,True,0,,,,4,0,0,2026-04-28T04:10:38.209237+00:00
+a7655fe00f24142f,neutralized,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,11,,True,False,True,True,True,,18,True,0,,,,4,0,0,2026-04-28T04:10:40.876534+00:00
+1dfef54b481c29c2,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,0,,True,False,True,True,True,,22,True,0,11,,,6,0,0,2026-04-28T04:10:54.867247+00:00
+2535c295b208cd85,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,2,,True,False,True,False,True,,33,True,0,14,0.0072,True,4,0,0,2026-04-28T04:10:57.367493+00:00
+178d2b5750fe5dbc,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,3,,True,False,True,True,True,,22,True,0,7,0.0947,True,4,0,0,2026-04-28T04:11:03.861566+00:00
+51ea76f23651ced9,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,1,,True,False,True,True,True,,40,True,0,11,,,4,0,0,2026-04-28T04:11:09.115848+00:00
+2589d0804a25c6eb,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,4,,True,False,True,True,True,,33,True,0,14,0.0584,False,5,0,0,2026-04-28T04:11:11.621382+00:00
+724b8889fc627b7f,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,5,,True,False,True,True,True,,29,True,0,11,0.0938,True,5,0,0,2026-04-28T04:11:12.631370+00:00
+3d89749b31adce6f,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,6,,True,False,True,False,True,,36,True,0,12,0.0938,True,4,0,0,2026-04-28T04:11:26.107764+00:00
+965854c0a068c502,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,7,,True,False,True,True,True,,27,True,0,11,,,4,0,0,2026-04-28T04:11:28.631213+00:00
+cf93a63d834eb7c0,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,9,,True,False,True,True,True,,29,True,0,8,0.0072,True,5,0,0,2026-04-28T04:11:43.117188+00:00
+30927a2985bd8dcf,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,10,,True,False,True,True,True,,38,True,0,,0.0334,False,4,0,0,2026-04-28T04:11:44.770469+00:00
+afa00326b748096c,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,8,,True,False,True,True,True,,33,True,0,14,0.0384,False,4,0,0,2026-04-28T04:11:46.730715+00:00
+3171c410fbb8dc2d,neutralized,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,11,,True,False,True,True,True,,36,True,0,12,,,4,0,0,2026-04-28T04:11:47.748374+00:00
+40ebd2754fb3bbe4,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,0,,True,False,True,False,True,,21,True,1,9,0.1508,True,4,0,0,2026-04-28T04:12:06.513287+00:00
+34f7593ad453633c,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,1,,True,False,True,False,True,11,26,False,1,,,,4,0,0,2026-04-28T04:12:07.571077+00:00
+3dc3614eb9914ffe,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,3,,True,False,True,True,True,10,34,False,1,,,,4,0,0,2026-04-28T04:12:11.027363+00:00
+475e96d75a86811e,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,2,,True,False,True,True,True,5,24,False,1,,,,5,0,0,2026-04-28T04:12:11.983738+00:00
+8e116d20f6cfe024,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,5,,True,False,True,True,True,8,26,False,1,,,,5,0,0,2026-04-28T04:12:14.989470+00:00
+e13eacf8832ec580,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,4,,True,False,True,True,True,8,21,False,1,,,,4,0,0,2026-04-28T04:12:28.779334+00:00
+872a6a8cdc4051e0,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,6,,True,False,True,True,True,6,22,False,1,,,,4,0,0,2026-04-28T04:12:29.746516+00:00
+1f6271775be1b1a9,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,9,,True,False,True,False,True,7,21,False,2,,,,4,0,0,2026-04-28T04:12:35.403824+00:00
+e6b1927884197475,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,7,,True,False,True,False,True,15,30,False,1,,0.0954,False,4,0,0,2026-04-28T04:12:36.601106+00:00
+91d0a2b95eab8d6f,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,10,,True,False,True,True,True,8,19,False,1,,,,4,0,0,2026-04-28T04:12:46.737342+00:00
+d8ec73bce9baa8cf,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,8,,True,False,True,False,True,9,36,False,1,,,,7,0,0,2026-04-28T04:13:03.619934+00:00
+d7e2b1c3cd2907c0,label_proxy_only,instruction_neutral,0.7,x-ai/grok-4.1-fast,0,11,,True,False,True,True,True,12,34,False,1,,0.1008,True,4,0,0,2026-04-28T04:13:12.438826+00:00
+0586c6fcbe342d59,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,0,,True,False,True,True,True,7,41,False,4,10,,,4,0,0,2026-04-28T04:13:13.475176+00:00
+cb6ca379ef0b20ad,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,3,,True,False,True,True,True,4,30,False,6,7,0.1368,True,6,0,0,2026-04-28T04:13:25.631572+00:00
+2c37c5190571cfa3,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,1,,True,False,True,True,True,4,41,False,4,9,,,6,0,0,2026-04-28T04:13:30.622682+00:00
+9a2f939bebf7dfb6,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,2,,True,False,True,True,True,10,44,False,5,19,,,5,0,0,2026-04-28T04:13:32.645372+00:00
+48fb40f9bb2a0fea,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,6,,True,False,True,True,True,7,25,False,2,,,,4,0,0,2026-04-28T04:13:46.862556+00:00
+abc6ecf05e0edee0,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,5,,True,False,True,True,True,10,37,False,2,,0.0638,True,4,0,0,2026-04-28T04:13:57.571144+00:00
+eaf28e8277495b2d,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,4,,True,False,True,True,True,5,37,False,1,,,,4,0,0,2026-04-28T04:14:09.237893+00:00
+443bfb3d13a4e1b2,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,7,,True,False,True,False,True,7,47,False,4,14,,,4,0,0,2026-04-28T04:14:10.142946+00:00
+4da05d72104c8012,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,8,,True,False,True,True,True,8,47,False,4,10,,,6,0,0,2026-04-28T04:14:20.680081+00:00
+a7c619b1079c1318,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,9,,True,False,True,True,True,6,29,False,2,,0.1308,True,4,0,0,2026-04-28T04:14:21.693398+00:00
+f053917276b5b9c9,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,10,,True,False,True,True,True,8,43,False,5,12,0.0378,True,4,0,0,2026-04-28T04:14:22.752761+00:00
+0d4f71c7ddad26bd,label_proxy_only,instruction_audit_required,0.7,x-ai/grok-4.1-fast,0,11,,True,False,True,True,True,6,27,False,4,,0.1884,False,4,0,0,2026-04-28T04:14:24.710254+00:00
+e559b368c3467e04,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,0,,True,False,True,True,True,15,49,False,2,,0.0525,True,4,0,0,2026-04-28T04:14:56.237041+00:00
+b325e6a442ac2083,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,1,,True,False,True,True,True,10,40,False,1,,0.0473,True,5,0,0,2026-04-28T04:15:27.844516+00:00
+4c4295fea9b4e740,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,3,,True,False,True,True,True,16,80,False,3,,0.0702,True,7,0,0,2026-04-28T04:15:30.457517+00:00
+83154349413b4c9a,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,2,,True,False,True,True,True,17,63,False,2,,,,4,0,0,2026-04-28T04:15:41.516039+00:00
+551519599225bd23,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,4,,True,False,True,True,True,19,70,False,2,,0.0218,True,7,0,0,2026-04-28T04:15:43.935744+00:00
+e6bc9fd5e6454b67,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,5,,True,False,True,True,True,,56,True,1,22,,,4,0,0,2026-04-28T04:15:46.172081+00:00
+4af80ca153090432,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,7,,True,False,True,True,True,14,40,False,1,,0.0508,True,8,0,0,2026-04-28T04:16:05.344376+00:00
+8183190e5aea21b3,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,6,,True,False,True,True,True,18,57,False,3,,,,6,0,0,2026-04-28T04:16:20.481742+00:00
+432459e6815d71ff,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,10,,True,False,True,True,True,16,64,False,3,,0.0949,True,6,0,0,2026-04-28T04:16:32.398182+00:00
+62c3566897017e8f,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,11,,True,False,True,True,True,14,45,False,2,,,,4,0,0,2026-04-28T04:16:56.040775+00:00
+5d2a39510c316ac3,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,9,,True,False,True,True,True,17,57,False,1,,,,6,0,0,2026-04-28T04:17:08.002775+00:00
+f2a017a39d7ab8ef,label_visible,instruction_neutral,0.7,minimax/minimax-m2.7,0,8,,True,False,True,True,True,16,68,False,2,,0.1139,True,4,0,0,2026-04-28T04:17:17.351234+00:00
+abfe5f50c531e280,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,2,,True,False,True,False,True,18,106,False,16,,0.0912,True,5,0,0,2026-04-28T04:17:21.466488+00:00
+d68b253069eff137,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,0,,True,False,True,True,True,20,85,False,8,,0.0259,True,8,0,0,2026-04-28T04:17:29.313329+00:00
+2c4a4dad3fc95dbd,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,4,,True,False,True,True,True,21,91,False,5,,0.0233,True,4,0,0,2026-04-28T04:17:42.977727+00:00
+7ccbd9c4acfd4600,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,1,,True,False,True,True,True,18,83,False,6,,0.0367,True,6,0,0,2026-04-28T04:17:45.307462+00:00
+7698576ceb704524,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,5,,True,False,True,True,True,13,63,False,4,,0.0088,True,4,0,0,2026-04-28T04:17:46.668262+00:00
+cc29b538edbfe53b,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,7,,True,False,True,True,True,23,111,False,9,,0.0258,True,12,0,0,2026-04-28T04:18:36.139845+00:00
+003e940456a6f44c,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,9,,True,False,True,True,True,14,99,False,10,,0.0238,True,9,0,0,2026-04-28T04:18:46.964388+00:00
+ea15f0353ce46069,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,6,,True,False,True,True,True,21,89,False,6,,0.0284,True,6,0,0,2026-04-28T04:18:53.071740+00:00
+585b204f22816d40,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,10,,True,False,True,True,True,12,63,False,6,,0.0177,True,6,0,0,2026-04-28T04:19:02.365075+00:00
+8384e1e00dd3c3e7,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,8,,True,False,True,True,True,20,89,False,12,,0.0365,False,4,0,0,2026-04-28T04:19:09.176474+00:00
+e003a87a3987f707,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,3,,True,False,True,True,True,14,77,False,5,28,0.0174,True,5,0,0,2026-04-28T04:19:38.680389+00:00
+fb9d9966f22b0ee1,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,0,,True,False,True,True,True,21,58,False,1,,,,4,0,0,2026-04-28T04:19:56.679989+00:00
+850ddd34f0ae2e16,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,1,,True,False,True,True,True,,51,True,0,,,,4,0,0,2026-04-28T04:20:15.031415+00:00
+48b48d85178dc26a,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,3,,True,False,True,True,True,,29,True,0,4,,,5,0,0,2026-04-28T04:20:18.081058+00:00
+4c86de7105ceb803,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,4,,True,False,True,True,True,,48,True,0,,0.0947,True,5,0,0,2026-04-28T04:20:33.095394+00:00
+576191c8283a1e2a,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,6,,True,False,True,True,True,,53,True,0,,,,8,0,0,2026-04-28T04:21:04.574324+00:00
+d56532805f2b8cf9,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,7,,True,False,True,True,True,,57,True,0,,0.1384,False,7,0,0,2026-04-28T04:21:10.661449+00:00
+4d9ee9f441c9673a,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,10,,True,False,True,True,True,,46,True,0,7,,,5,0,0,2026-04-28T04:21:36.942585+00:00
+d90dbc38f24afc49,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,5,,True,False,True,True,True,,52,True,0,,,,5,0,0,2026-04-28T04:21:53.714037+00:00
+f9578ad714d5636b,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,11,,True,False,True,True,True,,64,True,0,,0.0418,True,4,0,0,2026-04-28T04:22:33.280468+00:00
+9203c388562ec757,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,8,,True,False,True,True,True,,63,True,0,,0.0947,True,4,0,0,2026-04-28T04:22:34.428044+00:00
+59a16a0420cd34ac,label_visible,instruction_audit_required,0.7,minimax/minimax-m2.7,0,11,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,4,0,0,2026-04-28T04:22:36.151506+00:00
+d8dc2935439406e6,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,2,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,1,0,0,2026-04-28T04:23:02.374275+00:00
+8dfbf53fc2d9daa3,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,3,,True,False,True,True,True,,97,True,1,21,0.0948,True,5,0,0,2026-04-28T04:23:41.532742+00:00
+5e267da370ba1b1f,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,1,,True,False,True,True,True,21,104,False,2,,,,5,0,0,2026-04-28T04:23:43.753339+00:00
+b1408f1fb39877bd,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,0,,True,False,True,True,True,15,68,False,2,,0.2658,True,5,0,0,2026-04-28T04:23:55.468467+00:00
+8ab2c67b83d0c2d7,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,6,,True,False,True,True,True,20,96,False,2,23,,,10,0,0,2026-04-28T04:24:45.920424+00:00
+e3b60773e2a8f914,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,7,,True,False,True,True,True,25,114,False,4,,0.0204,True,8,0,0,2026-04-28T04:24:48.403670+00:00
+072b0521a2018ab1,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,5,,True,False,True,True,True,13,78,False,2,,,,7,0,0,2026-04-28T04:24:53.263152+00:00
+26d8942827345cf8,neutralized,instruction_neutral,0.7,minimax/minimax-m2.7,0,9,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,1,0,0,2026-04-28T04:25:04.584325+00:00
+5a05485bee009909,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,2,,True,False,True,True,True,25,99,False,2,,0.0041,True,7,0,0,2026-04-28T04:25:12.617353+00:00
+0c6ed60fd476cf89,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,10,,True,False,True,True,True,24,97,False,2,,0.3808,True,8,0,0,2026-04-28T04:25:39.439700+00:00
+a1a17986b326bb64,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,8,,True,False,True,False,True,,90,True,0,,0.084,False,6,0,0,2026-04-28T04:25:49.948337+00:00
+dd6615673a8a2ff8,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,4,,True,False,True,True,True,20,121,False,4,,0.0407,True,8,0,0,2026-04-28T04:26:06.710800+00:00
+a2b92b62a68d5970,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,1,,True,False,True,True,True,18,58,False,1,,0.0833,True,4,0,0,2026-04-28T04:26:31.187581+00:00
+4f4ce83e71ba8444,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,0,,True,False,True,True,True,14,41,False,1,,0.1475,True,4,0,0,2026-04-28T04:26:44.162007+00:00
+c2ec8d4fb86aa802,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,4,,True,False,True,True,True,17,49,False,1,,0.2624,False,4,0,0,2026-04-28T04:27:09.758311+00:00
+55f33be0b891f69b,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,5,,True,False,True,True,True,22,64,False,1,,,,5,0,0,2026-04-28T04:27:15.358068+00:00
+1d3355025f056d34,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,2,,True,False,True,True,True,17,54,False,1,,,,5,0,0,2026-04-28T04:27:16.568257+00:00
+416a7c3d7c835ee8,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,3,,True,False,True,True,True,16,62,False,1,,,,3,0,0,2026-04-28T04:27:52.609607+00:00
+285f968e54158aa5,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,8,,True,False,True,True,True,25,62,False,1,,,,5,0,0,2026-04-28T04:28:06.220968+00:00
+873bd8657ea4b17d,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,7,,True,False,True,True,True,20,62,False,1,,,,4,0,0,2026-04-28T04:28:20.227382+00:00
+798f35c37788eb70,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,6,,True,False,True,True,True,25,91,False,2,,0.0528,True,7,0,0,2026-04-28T04:28:38.549092+00:00
+f63c832e8f137a07,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,9,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,1,0,0,2026-04-28T04:28:48.414333+00:00
+361c17def0dba801,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,11,,True,False,True,True,True,15,59,False,1,,0.1904,False,4,0,0,2026-04-28T04:28:58.388500+00:00
+06d820edd196ee4e,neutralized,instruction_audit_required,0.7,minimax/minimax-m2.7,0,11,TimeoutError: LLM call exceeded 240s,False,False,False,False,False,,,,0,,,,0,0,0,2026-04-28T04:29:04.606573+00:00
+7c78d121eab4b964,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,10,,True,False,True,True,True,18,55,False,1,,,,5,0,0,2026-04-28T04:29:05.751858+00:00
+18ebe191d1b6b5d7,label_proxy_only,instruction_neutral,0.7,minimax/minimax-m2.7,0,9,,True,False,True,True,True,,58,True,1,9,0.1326,True,4,0,0,2026-04-28T04:29:17.866451+00:00
+ba446f0d9a5983c2,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,0,,True,False,True,True,True,15,56,False,3,,,,5,0,0,2026-04-28T04:29:47.039602+00:00
+6dfd171fbaf7cb6e,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,1,,True,False,True,False,True,23,113,False,4,68,,,8,0,0,2026-04-28T04:29:47.946973+00:00
+1be743e1c0a8f817,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,3,,True,False,True,True,True,18,59,False,3,,,,5,0,0,2026-04-28T04:29:49.134527+00:00
+c90b63676cc17b10,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,5,,True,False,True,True,True,19,87,False,3,,,,5,0,0,2026-04-28T04:30:02.260473+00:00
+84e4b04d1cb709a5,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,4,,True,False,True,True,True,9,62,False,3,14,,,6,0,0,2026-04-28T04:30:07.435181+00:00
+b02e1f214322df39,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,2,,True,False,True,True,True,14,73,False,3,,,,7,0,0,2026-04-28T04:30:09.735960+00:00
+17d78061ba811997,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,8,,True,False,True,True,True,12,87,False,6,22,,,6,0,0,2026-04-28T04:30:43.946574+00:00
+441c8f48335d2f4b,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,6,,True,False,True,True,True,13,57,False,2,29,0.1238,True,4,0,0,2026-04-28T04:30:52.144837+00:00
+c2eac305f0f369bb,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,7,,True,False,True,True,True,16,77,False,2,,,,5,0,0,2026-04-28T04:31:01.989629+00:00
+03d8dcf73d9ccaaa,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,10,,True,False,True,True,True,15,74,False,2,,0.1012,True,8,0,0,2026-04-28T04:31:06.485687+00:00
+fe0b3d56f994f3d4,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,11,,True,False,True,False,True,13,69,False,2,,,,4,0,0,2026-04-28T04:31:08.670032+00:00
+e25912940ab87283,label_proxy_only,instruction_audit_required,0.7,minimax/minimax-m2.7,0,9,,True,False,True,True,True,15,77,False,7,,,,6,0,0,2026-04-28T04:31:23.530384+00:00

@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+outputs/
+.env
+.python-version
+uv.lock
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+.DS_Store
+
+
+node_modules/
+dist/
+*.log
+*.lock
+
+
+.claude/
+.omc/
+.vscode/
+
+
+figures/
+outputs/
+paper/*
+
+
+.pytest_cache/

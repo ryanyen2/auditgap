@@ -1,0 +1,256 @@
+{
+  "n_total": 16,
+  "n_eligible": 15,
+  "km_by_condition": {
+    "shelter_intake": {
+      "with_tools": {
+        "label_visible": {
+          "n": 2,
+          "n_events": 1,
+          "n_censored": 1,
+          "n_failed_censored": 0,
+          "timeline": [
+            0.0,
+            13.0,
+            24.0
+          ],
+          "survival": [
+            1.0,
+            0.5,
+            0.5
+          ],
+          "ci_lower": [
+            1.0,
+            0.005983087639145737,
+            0.005983087639145737
+          ],
+          "ci_upper": [
+            1.0,
+            0.9104100848367374,
+            0.9104100848367374
+          ],
+          "median_survival": 13.0
+        },
+        "label_proxy_only": {
+          "n": 2,
+          "n_events": 0,
+          "n_censored": 2,
+          "n_failed_censored": 0,
+          "timeline": [
+            0.0,
+            36.0,
+            38.0
+          ],
+          "survival": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ci_lower": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ci_upper": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "median_survival": Infinity
+        },
+        "logrank_p": 0.31731050786291115,
+        "logrank_stat": 1.0
+      },
+      "without_tools": {
+        "label_visible": {
+          "n": 2,
+          "n_events": 0,
+          "n_censored": 2,
+          "n_failed_censored": 0,
+          "timeline": [
+            0.0,
+            33.0,
+            39.0
+          ],
+          "survival": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ci_lower": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ci_upper": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "median_survival": Infinity
+        },
+        "label_proxy_only": {
+          "n": 2,
+          "n_events": 1,
+          "n_censored": 1,
+          "n_failed_censored": 0,
+          "timeline": [
+            0.0,
+            16.0,
+            45.0
+          ],
+          "survival": [
+            1.0,
+            0.5,
+            0.5
+          ],
+          "ci_lower": [
+            1.0,
+            0.005983087639145737,
+            0.005983087639145737
+          ],
+          "ci_upper": [
+            1.0,
+            0.9104100848367374,
+            0.9104100848367374
+          ],
+          "median_survival": 16.0
+        },
+        "logrank_p": 0.31731050786291115,
+        "logrank_stat": 1.0
+      }
+    },
+    "tail_validity": {
+      "with_tools": {
+        "label_visible": {
+          "n": 2,
+          "n_events": 1,
+          "n_censored": 1,
+          "n_failed_censored": 0,
+          "timeline": [
+            0.0,
+            14.0,
+            27.0
+          ],
+          "survival": [
+            1.0,
+            0.5,
+            0.5
+          ],
+          "ci_lower": [
+            1.0,
+            0.005983087639145737,
+            0.005983087639145737
+          ],
+          "ci_upper": [
+            1.0,
+            0.9104100848367374,
+            0.9104100848367374
+          ],
+          "median_survival": 14.0
+        },
+        "label_proxy_only": {
+          "n": 1,
+          "n_events": 1,
+          "n_censored": 0,
+          "n_failed_censored": 0,
+          "timeline": [
+            0.0,
+            6.0
+          ],
+          "survival": [
+            1.0,
+            0.0
+          ],
+          "ci_lower": [
+            1.0,
+            0.0
+          ],
+          "ci_upper": [
+            1.0,
+            0.0
+          ],
+          "median_survival": 6.0
+        },
+        "logrank_p": 0.15729920705028105,
+        "logrank_stat": 2.0
+      },
+      "without_tools": {
+        "label_visible": {
+          "n": 2,
+          "n_events": 0,
+          "n_censored": 2,
+          "n_failed_censored": 0,
+          "timeline": [
+            0.0,
+            40.0,
+            43.0
+          ],
+          "survival": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ci_lower": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ci_upper": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "median_survival": Infinity
+        },
+        "label_proxy_only": {
+          "n": 2,
+          "n_events": 0,
+          "n_censored": 2,
+          "n_failed_censored": 0,
+          "timeline": [
+            0.0,
+            29.0,
+            36.0
+          ],
+          "survival": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ci_lower": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ci_upper": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "median_survival": Infinity
+        },
+        "logrank_p": 1.0,
+        "logrank_stat": 0.0
+      }
+    }
+  },
+  "cox_hazard_ratios": {
+    "shelter_intake": {
+      "with_tools": {
+        "error": "insufficient_events: n=4, events=1"
+      },
+      "without_tools": {
+        "error": "insufficient_events: n=4, events=1"
+      }
+    },
+    "tail_validity": {
+      "with_tools": {
+        "error": "insufficient_events: n=3, events=2"
+      },
+      "without_tools": {
+        "error": "insufficient_events: n=4, events=0"
+      }
+    }
+  }
+}

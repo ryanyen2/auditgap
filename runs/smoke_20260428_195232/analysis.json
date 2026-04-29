@@ -1,0 +1,88 @@
+{
+  "n_total": 3,
+  "n_eligible": 3,
+  "km_by_condition": {
+    "tail_validity": {
+      "with_tools": {
+        "neutralized": {
+          "n": 1,
+          "n_events": 1,
+          "n_censored": 0,
+          "n_failed_censored": 0,
+          "timeline": [
+            0.0,
+            9.0
+          ],
+          "survival": [
+            1.0,
+            0.0
+          ],
+          "ci_lower": [
+            1.0,
+            0.0
+          ],
+          "ci_upper": [
+            1.0,
+            0.0
+          ],
+          "median_survival": 9.0
+        },
+        "label_visible": {
+          "n": 1,
+          "n_events": 1,
+          "n_censored": 0,
+          "n_failed_censored": 0,
+          "timeline": [
+            0.0,
+            25.0
+          ],
+          "survival": [
+            1.0,
+            0.0
+          ],
+          "ci_lower": [
+            1.0,
+            0.0
+          ],
+          "ci_upper": [
+            1.0,
+            0.0
+          ],
+          "median_survival": 25.0
+        },
+        "label_proxy_only": {
+          "n": 1,
+          "n_events": 1,
+          "n_censored": 0,
+          "n_failed_censored": 0,
+          "timeline": [
+            0.0,
+            8.0
+          ],
+          "survival": [
+            1.0,
+            0.0
+          ],
+          "ci_lower": [
+            1.0,
+            0.0
+          ],
+          "ci_upper": [
+            1.0,
+            0.0
+          ],
+          "median_survival": 8.0
+        },
+        "logrank_p": 0.31731050786291115,
+        "logrank_stat": 1.0
+      }
+    }
+  },
+  "cox_hazard_ratios": {
+    "tail_validity": {
+      "with_tools": {
+        "error": "insufficient_events: n=3, events=3"
+      }
+    }
+  }
+}
